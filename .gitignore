@@ -1,0 +1,8 @@
+.env*
+*.key
+.bundle/
+vendor/bundle/
+log/
+tmp/
+coverage/
+.DS_Store
